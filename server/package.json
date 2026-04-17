@@ -1,5 +1,5 @@
 {
-  "name": "mcp-unity-server",
+  "name": "@iflow-mcp/chir24-unity_mcp",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -11,6 +11,9 @@
     "test": "jest --runInBand",
     "lint": "eslint \"src/**/*.{ts,tsx}\"",
     "lint:fix": "eslint \"src/**/*.{ts,tsx}\" --fix"
+  },
+  "bin": {
+    "iflow-mcp_chir24-unity_mcp": "dist/index.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",
